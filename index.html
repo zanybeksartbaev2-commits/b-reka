@@ -1,0 +1,702 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Белая Река — Свежесть, которую чувствуешь | Молочная продукция Кыргызстана</title>
+  <meta name="description" content="Белая Река — натуральная молочная продукция из самого сердца Кыргызстана. Молоко, кефир, йогурт, сметана, творог и масло." />
+
+  <meta property="og:title" content="Белая Река — Свежесть, которую чувствуешь" />
+  <meta property="og:description" content="Натуральность, качество и забота в каждом продукте." />
+  <meta property="og:image" content="images/hero-mountains.jpg" />
+  <meta property="og:type" content="website" />
+
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cpath fill='%230056D2' d='M32 4C32 4 12 28 12 42a20 20 0 0 0 40 0C52 28 32 4 32 4z'/%3E%3Cpath fill='%23ffffff' opacity='0.4' d='M24 38a8 8 0 0 1 8-8c-2 4-2 10 2 14a8 8 0 0 1-10-6z'/%3E%3C/svg%3E" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800;900&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="milk-cursor" id="milkCursor" aria-hidden="true"></div>
+
+  <svg class="milk-river-bg" viewBox="0 0 1440 4000" preserveAspectRatio="none" aria-hidden="true">
+    <path id="milkRiverPath" d="M-100,200 C400,450 1100,150 1540,600 C1100,1100 200,900 -100,1500 C400,2100 1200,1800 1540,2400 C1000,3000 300,2800 -100,3500" fill="none" stroke="url(#riverGrad)" stroke-width="18" stroke-linecap="round" />
+    <defs>
+      <linearGradient id="riverGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+        <stop offset="0%" stop-color="#e0f2fe" stop-opacity="0.7" />
+        <stop offset="50%" stop-color="#bae6fd" stop-opacity="0.5" />
+        <stop offset="100%" stop-color="#dcfce7" stop-opacity="0.7" />
+      </linearGradient>
+    </defs>
+  </svg>
+
+  <header class="header" id="header">
+    <div class="container header-inner">
+      <a href="#hero" class="logo" aria-label="Белая Река — На главную">
+        <span class="logo-drop">
+          <svg viewBox="0 0 36 36" width="32" height="32">
+            <path fill="currentColor" d="M18 2C18 2 6 16.5 6 24.5a12 12 0 0 0 24 0C30 16.5 18 2 18 2z"/>
+            <path fill="#ffffff" opacity="0.55" d="M13.5 23a5 5 0 0 1 5-5c-1.5 2.5-1.5 6 1.5 8.5a5 5 0 0 1-6.5-3.5z"/>
+          </svg>
+        </span>
+        <span class="logo-text">БЕЛАЯ РЕКА</span>
+      </a>
+
+      <nav class="nav" id="navMenu" aria-label="Основная навигация">
+        <a href="#hero" class="nav-link" data-i18n="nav_home">Главная</a>
+        <a href="#about" class="nav-link" data-i18n="nav_about">О компании</a>
+        <a href="#products" class="nav-link" data-i18n="nav_products">Продукция</a>
+        <a href="#production" class="nav-link" data-i18n="nav_production">Производство</a>
+        <a href="#quality" class="nav-link" data-i18n="nav_quality">Качество</a>
+        <a href="#partnership" class="nav-link" data-i18n="nav_partnership">Сотрудничество</a>
+        <a href="#news" class="nav-link" data-i18n="nav_news">Новости</a>
+        <a href="#contacts" class="nav-link" data-i18n="nav_contacts">Контакты</a>
+      </nav>
+
+      <div class="header-actions">
+        <button class="icon-btn" id="openSearchBtn" title="Поиск по сайту" aria-label="Поиск">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg>
+        </button>
+
+        <button class="icon-btn badge-btn" id="openFavoritesBtn" title="Избранное" aria-label="Избранное">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4.05 3 5.5l7 7Z"/></svg>
+          <span class="badge" id="favCount">0</span>
+        </button>
+
+        <button class="icon-btn badge-btn" id="openCompareBtn" title="Сравнение продуктов" aria-label="Сравнение">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M16 3h5v5M4 20L21 3M21 16v5h-5M15 15l6 6M4 4l5 5"/></svg>
+          <span class="badge" id="compareCount">0</span>
+        </button>
+
+        <button class="icon-btn" id="themeToggleBtn" title="Смена освещения (День / Вечер)" aria-label="Смена освещения">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/></svg>
+        </button>
+
+        <div class="lang-switcher" role="group" aria-label="Выбор языка">
+          <button class="lang-btn active" data-lang="ru">RU</button>
+          <button class="lang-btn" data-lang="kg">KG</button>
+          <button class="lang-btn" data-lang="en">EN</button>
+        </div>
+
+        <a href="#partnership" class="btn btn-primary btn-sm hide-mobile" data-i18n="btn_partner">Стать партнёром</a>
+
+        <button class="burger-btn" id="burgerBtn" aria-label="Открыть меню" aria-expanded="false">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" id="hero">
+      <div class="hero-bg">
+        <img src="images/hero-mountains.jpg" alt="Панорама гор и зелёных пастбищ Кыргызстана" class="hero-bg-img" id="heroParallaxImg" onerror="this.style.display='none'" />
+        <div class="hero-gradient-overlay"></div>
+        <canvas id="heroSplashCanvas" aria-hidden="true"></canvas>
+      </div>
+
+      <div class="container hero-content">
+        <div class="hero-badge glass-pill reveal">
+          <span class="pulse-dot"></span>
+          <span data-i18n="hero_badge">Природная чистота Кыргызстана</span>
+        </div>
+
+        <h1 class="hero-title reveal" data-i18n="hero_title">
+          БЕЛАЯ РЕКА — СВЕЖЕСТЬ, КОТОРУЮ ЧУВСТВУЕШЬ
+        </h1>
+
+        <p class="hero-subtitle reveal" data-i18n="hero_subtitle">
+          Натуральность, качество и забота в каждом продукте.
+        </p>
+
+        <div class="hero-buttons reveal">
+          <a href="#about" class="btn btn-primary btn-lg" data-i18n="hero_btn_world">
+            Открыть мир Белой Реки
+          </a>
+          <a href="#products" class="btn btn-glass btn-lg" data-i18n="hero_btn_products">
+            Смотреть продукцию
+          </a>
+        </div>
+
+        <div class="hero-quick-bar glass-panel reveal">
+          <button class="quick-action" data-modal="videoModal" data-video="images/video-journey.mp4" data-title="Путешествие молока (Рекламный ролик)">
+            <span class="qa-icon">▶</span>
+            <span>Смотреть видео</span>
+          </button>
+          <button class="quick-action" data-scroll="#fridgeSection">
+            <span class="qa-icon">❄️</span>
+            <span>Волшебный холодильник</span>
+          </button>
+          <button class="quick-action" data-scroll="#partnership">
+            <span class="qa-icon">📍</span>
+            <span>Где купить</span>
+          </button>
+        </div>
+      </div>
+
+      <div class="wave-divider">
+        <svg viewBox="0 0 1440 120" preserveAspectRatio="none">
+          <path fill="#ffffff" d="M0,64L80,69.3C160,75,320,85,480,80C640,75,800,53,960,48C1120,43,1280,53,1360,58.7L1440,64L1440,120L1360,120C1280,120,1120,120,960,120C800,120,640,120,480,120C320,120,160,120,80,120L0,120Z"></path>
+        </svg>
+      </div>
+    </section>
+
+    <section class="section commercials-section" id="commercials">
+      <div class="container">
+        <div class="section-header">
+          <span class="eyebrow">Cinematic Advertising</span>
+          <h2 class="section-title">Истории свежести в кадре</h2>
+          <p class="section-desc">Три визуальные концепции бренда. Нажмите на сцену для запуска (звук включается пользователем).</p>
+        </div>
+
+        <div class="commercials-grid">
+          <article class="video-scene-card glass-card">
+            <div class="video-poster-box">
+              <img src="images/hero-mountains.jpg" alt="Путешествие молока" loading="lazy" onerror="this.src='data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 width=%22600%22 height=%22360%22%3E%3Crect fill=%22%23e0f2fe%22 width=%22600%22 height=%22360%22/%3E%3Ctext x=%2250%25%22 y=%2250%25%22 dominant-baseline=%22middle%22 text-anchor=%22middle%22 fill=%22%230056D2%22 font-family=%22sans-serif%22 font-size=%2220%22%3Eimages/video-journey.mp4%3C/text%3E%3C/svg%3E'" />
+              <span class="video-duration">0:25</span>
+              <button class="play-circle-btn" data-modal="videoModal" data-video="images/video-journey.mp4" data-title="Видео №1 — «Путешествие молока»" aria-label="Смотреть видео Путешествие молока">▶</button>
+            </div>
+            <div class="video-scene-info">
+              <h3>Видео №1 — «Путешествие молока»</h3>
+              <p>Путь от горных пастбищ Кыргызстана и фермы до современного производства и готовой продукции.</p>
+            </div>
+          </article>
+
+          <article class="video-scene-card glass-card">
+            <div class="video-poster-box">
+              <img src="images/about-farm.jpg" alt="Маскот Белой Реки" loading="lazy" onerror="this.src='data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 width=%22600%22 height=%22360%22%3E%3Crect fill=%22%23dcfce7%22 width=%22600%22 height=%22360%22/%3E%3Ctext x=%2250%25%22 y=%2250%25%22 dominant-baseline=%22middle%22 text-anchor=%22middle%22 fill=%22%2315803d%22 font-family=%22sans-serif%22 font-size=%2220%22%3Eimages/video-mascot.mp4%3C/text%3E%3C/svg%3E'" />
+              <span class="video-duration">0:18</span>
+              <button class="play-circle-btn" data-modal="videoModal" data-video="images/video-mascot.mp4" data-title="Видео №2 — «Маскот Белой Реки»" aria-label="Смотреть видео Маскот Белой Реки">▶</button>
+            </div>
+            <div class="video-scene-info">
+              <h3>Видео №2 — «Маскот Белой Реки»</h3>
+              <p>Дружелюбная фирменная 3D-корова знакомит посетителей с философией бренда и продукцией.</p>
+            </div>
+          </article>
+
+          <article class="video-scene-card glass-card">
+            <div class="video-poster-box">
+              <img src="images/factory-step.jpg" alt="Вкус свежести" loading="lazy" onerror="this.src='data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 width=%22600%22 height=%22360%22%3E%3Crect fill=%22%23f0f9ff%22 width=%22600%22 height=%22360%22/%3E%3Ctext x=%2250%25%22 y=%2250%25%22 dominant-baseline=%22middle%22 text-anchor=%22middle%22 fill=%22%230369a1%22 font-family=%22sans-serif%22 font-size=%2220%22%3Eimages/video-freshness.mp4%3C/text%3E%3C/svg%3E'" />
+              <span class="video-duration">0:15</span>
+              <button class="play-circle-btn" data-modal="videoModal" data-video="images/video-freshness.mp4" data-title="Видео №3 — «Вкус свежести»" aria-label="Смотреть видео Вкус свежести">▶</button>
+            </div>
+            <div class="video-scene-info">
+              <h3>Видео №3 — «Вкус свежести»</h3>
+              <p>Реалистичное наливание молока в стакан, брызги, капли, молочные волны и появление упаковок.</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section products-section" id="products">
+      <div class="container">
+        <div class="section-header">
+          <span class="eyebrow" data-i18n="prod_eyebrow">Ассортимент</span>
+          <h2 class="section-title" data-i18n="prod_title">Наша продукция</h2>
+          <p class="section-desc">Нажмите на карточку для изучения состава, вращайте упаковку на 360° или добавьте продукт в «Волшебный холодильник».</p>
+        </div>
+
+        <div class="catalog-controls glass-panel">
+          <div class="category-tabs" id="categoryTabs" role="tablist">
+            <button class="tab-btn active" data-category="all">Все категории</button>
+            <button class="tab-btn" data-category="milk">Молоко</button>
+            <button class="tab-btn" data-category="kefir">Кефир</button>
+            <button class="tab-btn" data-category="yogurt">Йогурт</button>
+            <button class="tab-btn" data-category="smetana">Сметана</button>
+            <button class="tab-btn" data-category="tvorog">Творог</button>
+            <button class="tab-btn" data-category="butter">Сливочное масло</button>
+            <button class="tab-btn" data-category="other">Другие категории</button>
+          </div>
+
+          <div class="search-box">
+            <input type="search" id="productSearchInput" placeholder="Поиск продукции..." aria-label="Поиск продукции" />
+          </div>
+        </div>
+
+        <div class="products-grid" id="productsGrid"></div>
+
+        <div class="catalog-footer-actions">
+          <button class="btn btn-outline" id="downloadCatalogBtn">📥 Скачать каталог продукции (PDF)</button>
+          <button class="btn btn-primary" data-scroll="#fridgeSection">❄️ Собрать набор в холодильнике</button>
+        </div>
+      </div>
+    </section>
+
+    <section class="section fridge-section" id="fridgeSection">
+      <div class="container">
+        <div class="fridge-wrapper glass-panel">
+          <div class="fridge-info">
+            <span class="eyebrow">Интерактивный конструктор</span>
+            <h2>Волшебный холодильник «Белая Река»</h2>
+            <p>Добавляйте любимые продукты из каталога или выбирайте позиции ниже, чтобы собрать персональный набор.</p>
+
+            <div class="quick-add-pills" id="fridgeQuickAdd"></div>
+
+            <div class="fridge-actions">
+              <button class="btn btn-primary" id="orderSetBtn">Оформить заявку на набор</button>
+              <button class="btn btn-outline" id="clearFridgeBtn">Очистить полки</button>
+            </div>
+          </div>
+
+          <div class="fridge-visual">
+            <div class="fridge-door">
+              <div class="fridge-header">
+                <span>❄️ +4°C Свежесть</span>
+                <span id="fridgeItemCount">0 шт.</span>
+              </div>
+              <div class="fridge-shelves" id="fridgeShelves">
+                <div class="fridge-empty-state">Нажмите «+ В холодильник» на любом продукте или выберите слева</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section about-section" id="about">
+      <div class="container">
+        <div class="about-grid">
+          <div class="about-text">
+            <span class="eyebrow">Философия бренда</span>
+            <h2 class="section-title">О компании «Белая Река»</h2>
+            <p class="lead-text">Мы объединяем чистейшую природу предгорий Кыргызстана, бережное отношение к животным и высокие технологии переработки молока.</p>
+            <div class="about-pillars">
+              <div class="pillar-card">
+                <h4>История компании</h4>
+                <p>[Добавить реальную дату основания и ключевые этапы развития компании «Белая Река»].</p>
+              </div>
+              <div class="pillar-card">
+                <h4>Миссия</h4>
+                <p>Обеспечивать каждую семью свежими, натуральными и полезными молочными продуктами, сохраняя природную пользу.</p>
+              </div>
+              <div class="pillar-card">
+                <h4>Ценности</h4>
+                <p>Честность состава, строгий контроль на каждом литре сырья, уважение к фермерам и забота о потребителях.</p>
+              </div>
+            </div>
+
+            <div class="btn-group">
+              <button class="btn btn-primary" data-modal="infoModal" data-info-type="about">Подробнее о компании</button>
+              <button class="btn btn-outline" data-modal="infoModal" data-info-type="history">Наша история</button>
+            </div>
+          </div>
+
+          <div class="about-visual-box">
+            <div class="interactive-farm-card">
+              <div class="farm-controls">
+                <span class="badge-live">Интерактивная мини-ферма</span>
+                <button class="btn-tiny" id="farmFeedBtn">🌿 Покормить коров</button>
+                <button class="btn-tiny" id="farmCloudBtn">☁️ Сменить погоду</button>
+              </div>
+              <canvas id="farmCanvas" width="600" height="380" aria-label="Интерактивная ферма с коровами, травой и облаками"></canvas>
+              <div class="farm-caption">Кликните по сцене или коровам. Фото фермы: <code>images/about-farm.jpg</code></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section production-section" id="production">
+      <div class="container">
+        <div class="section-header">
+          <span class="eyebrow">От фермы до стола</span>
+          <h2 class="section-title">Наше производство</h2>
+          <p class="section-desc">Прозрачный путь молока через 7 этапов контроля и бережной обработки.</p>
+        </div>
+
+        <div class="pipeline-container glass-panel">
+          <div class="milk-pipe-track">
+            <div class="milk-pipe-fill" id="milkPipeFill"></div>
+          </div>
+
+          <div class="stages-steps" id="productionSteps">
+            <button class="stage-step active" data-step="0"><span>1</span>Ферма</button>
+            <button class="stage-step" data-step="1"><span>2</span>Сбор молока</button>
+            <button class="stage-step" data-step="2"><span>3</span>Проверка сырья</button>
+            <button class="stage-step" data-step="3"><span>4</span>Производство</button>
+            <button class="stage-step" data-step="4"><span>5</span>Контроль качества</button>
+            <button class="stage-step" data-step="5"><span>6</span>Фасовка</button>
+            <button class="stage-step" data-step="6"><span>7</span>Готовая продукция</button>
+          </div>
+
+          <div class="stage-detail-card" id="stageDetailCard">
+            <div class="stage-detail-media">
+              <img src="images/factory-step.jpg" alt="Этап производства" id="stageImage" onerror="this.src='data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 width=%22600%22 height=%22380%22%3E%3Crect fill=%22%23e0f2fe%22 width=%22600%22 height=%22380%22/%3E%3Ctext x=%2250%25%22 y=%2250%25%22 dominant-baseline=%22middle%22 text-anchor=%22middle%22 fill=%22%230056D2%22 font-family=%22sans-serif%22 font-size=%2218%22%3Eimages/factory-step.jpg%3C/text%3E%3C/svg%3E'" />
+            </div>
+            <div class="stage-detail-info">
+              <span class="step-counter" id="stageCounter">Этап 1 из 7</span>
+              <h3 id="stageTitle">1. Ферма</h3>
+              <p id="stageDesc">Сбор свежего молока начинается на проверенных фермерских хозяйствах с соблюдением санитарных норм и температурного режима охлаждения.</p>
+              <div class="btn-group">
+                <button class="btn btn-primary" data-modal="videoModal" data-video="images/video-production.mp4" data-title="Виртуальная экскурсия по производству">Виртуальная экскурсия</button>
+                <button class="btn btn-outline" data-modal="partnerModal" data-subject="Экскурсия на производство">Посетить производство</button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section quality-section" id="quality">
+      <div class="container">
+        <div class="quality-grid">
+          <div class="quality-drop-stage">
+            <canvas id="milkDrop3DCanvas" width="440" height="440" aria-label="Интерактивная 3D-капля молока"></canvas>
+            <p class="drop-hint">Прокручивайте страницу, чтобы увидеть трансформацию капли</p>
+          </div>
+
+          <div class="quality-content">
+            <span class="eyebrow">Безопасность и доверие</span>
+            <h2 class="section-title">Безупречное качество</h2>
+            <p>Каждая партия сырья и готовой продукции проходит лабораторную проверку перед отправкой в торговые точки.</p>
+
+            <div class="quality-topics">
+              <div class="q-item">
+                <strong>Контроль качества</strong>
+                <span>Многоступенчатый мониторинг на всех этапах переработки.</span>
+              </div>
+              <div class="q-item">
+                <strong>Производственные технологии</strong>
+                <span>Закрытый цикл переработки, исключающий контакт с внешней средой.</span>
+              </div>
+              <div class="q-item">
+                <strong>Стандарты и сертификаты</strong>
+                <span>[Загрузить настоящие сертификаты соответствия и стандарты компании].</span>
+              </div>
+            </div>
+
+            <div class="btn-group">
+              <button class="btn btn-primary" data-modal="infoModal" data-info-type="quality">Подробнее о качестве</button>
+              <button class="btn btn-outline" data-modal="certsModal">Наши сертификаты</button>
+              <button class="btn btn-glass-dark" id="downloadCertBtn">Скачать сертификат</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section partnership-section" id="partnership">
+      <div class="container">
+        <div class="section-header">
+          <span class="eyebrow">B2B и Дистрибуция</span>
+          <h2 class="section-title">Сотрудничество с «Белой Рекой»</h2>
+          <p class="section-desc">Приглашаем к партнёрству дистрибьюторов, торговые сети, магазины, сегмент HoReCa и поставщиков сырья.</p>
+        </div>
+
+        <div class="b2b-roles-grid">
+          <div class="b2b-card">
+            <h3>Дистрибьюторам</h3>
+            <p>Маркетинговая поддержка, стабильные поставки и прозрачные условия работы.</p>
+            <button class="btn btn-sm btn-outline" data-partner-type="Стать дистрибьютором">Стать дистрибьютором</button>
+          </div>
+          <div class="b2b-card">
+            <h3>Оптовым покупателям и сетям</h3>
+            <p>Регулярная логистика свежего ассортимента для супермаркетов и магазинов у дома.</p>
+            <button class="btn btn-sm btn-outline" data-partner-type="Заказать оптом">Заказать оптом</button>
+          </div>
+          <div class="b2b-card">
+            <h3>Поставщикам сырья</h3>
+            <p>Долгосрочное сотрудничество с фермерскими хозяйствами по приёму качественного молока.</p>
+            <button class="btn btn-sm btn-outline" data-partner-type="Стать поставщиком">Стать поставщиком</button>
+          </div>
+        </div>
+
+        <div class="map-and-form-grid glass-panel">
+          <div class="kg-map-box">
+            <h3>География присутствия в Кыргызстане</h3>
+            <p class="map-sub">Выберите область на карте, чтобы увидеть статус регионального представительства:</p>
+
+            <svg class="kg-map-svg" viewBox="0 0 800 400" role="img" aria-label="Интерактивная карта Кыргызстана">
+              <g class="kg-region" data-region="Таласская область" data-info="[Указать точки продаж / дистрибьютора в Таласской области]">
+                <path d="M140,110 L240,95 L260,145 L165,160 Z" />
+                <text x="195" y="132">Талас</text>
+              </g>
+              <g class="kg-region active" data-region="Чуйская область и г. Бишкек" data-info="[Добавить адрес головного офиса / дистрибуции в Чуйской области]">
+                <path d="M250,80 L430,70 L445,135 L270,145 Z" />
+                <text x="345" y="110">Чуй / Бишкек</text>
+              </g>
+              <g class="kg-region" data-region="Иссык-Кульская область" data-info="[Указать точки продаж / приёмные пункты в Иссык-Кульской области]">
+                <path d="M440,75 L730,85 L710,175 L460,165 Z" />
+                <text x="585" y="130">Иссык-Куль</text>
+              </g>
+              <g class="kg-region" data-region="Джалал-Абадская область" data-info="[Указать дистрибьютора в Джалал-Абадской области]">
+                <path d="M130,170 L310,155 L325,245 L145,255 Z" />
+                <text x="225" y="208">Джалал-Абад</text>
+              </g>
+              <g class="kg-region" data-region="Нарынская область" data-info="[Указать дистрибьютора в Нарынской области]">
+                <path d="M320,150 L540,165 L520,275 L330,260 Z" />
+                <text x="425" y="215">Нарын</text>
+              </g>
+              <g class="kg-region" data-region="Ошская область и г. Ош" data-info="[Указать представительство в Ошской области]">
+                <path d="M180,260 L360,265 L350,350 L195,345 Z" />
+                <text x="270" y="308">Ош</text>
+              </g>
+              <g class="kg-region" data-region="Баткенская область" data-info="[Указать представительство в Баткенской области]">
+                <path d="M50,285 L185,280 L180,365 L45,360 Z" />
+                <text x="115" y="325">Баткен</text>
+              </g>
+            </svg>
+
+            <div class="region-info-banner" id="regionInfoBanner">
+              <strong id="selectedRegionName">Чуйская область и г. Бишкек</strong>
+              <p id="selectedRegionDesc">[Добавить адрес головного офиса / дистрибуции в Чуйской области]</p>
+            </div>
+
+            <div class="b2b-quick-links">
+              <button class="btn btn-sm btn-primary" data-partner-type="Запросить прайс-лист">Запросить прайс-лист</button>
+              <button class="btn btn-sm btn-outline" data-partner-type="Получить коммерческое предложение">Получить КП</button>
+              <button class="btn btn-sm btn-outline" data-modal="cabinetModal">Кабинет партнёра (Демо)</button>
+            </div>
+          </div>
+
+          <div class="partner-form-box">
+            <h3 id="partnerFormTitle">Стать партнёром</h3>
+            <p class="form-notice">⚠️ Примечание: для боевой отправки заявок требуется подключение серверного обработчика (API / CRM).</p>
+            <form id="partnerForm" class="styled-form">
+              <input type="hidden" id="partnerRequestType" value="Стать партнёром" />
+              <div class="form-group">
+                <label for="pName">Ваше имя *</label>
+                <input type="text" id="pName" required placeholder="Введите ваше имя" />
+              </div>
+              <div class="form-group">
+                <label for="pCompany">Название компании *</label>
+                <input type="text" id="pCompany" required placeholder="ОсОО / ИП / Торговая сеть" />
+              </div>
+              <div class="form-row">
+                <div class="form-group">
+                  <label for="pPhone">Телефон *</label>
+                  <input type="tel" id="pPhone" required placeholder="+996 (___) __-__-__" />
+                </div>
+                <div class="form-group">
+                  <label for="pEmail">Электронная почта</label>
+                  <input type="email" id="pEmail" placeholder="name@company.kg" />
+                </div>
+              </div>
+              <div class="form-group">
+                <label for="pMessage">Сообщение / Объём закупок</label>
+                <textarea id="pMessage" rows="3" placeholder="Опишите ваш запрос..."></textarea>
+              </div>
+              <button type="submit" class="btn btn-primary btn-block">Отправить заявку</button>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section recipes-section" id="recipes">
+      <div class="container">
+        <div class="section-header">
+          <span class="eyebrow">Вдохновение на кухне</span>
+          <h2 class="section-title">Рецепты с «Белой Рекой»</h2>
+          <p class="section-desc">Идеи вкусных завтраков, десертов и домашней выпечки на основе натуральных молочных продуктов.</p>
+        </div>
+
+        <div class="catalog-controls glass-panel">
+          <div class="category-tabs" id="recipeTabs">
+            <button class="tab-btn active" data-rcat="all">Все рецепты</button>
+            <button class="tab-btn" data-rcat="breakfast">Завтраки</button>
+            <button class="tab-btn" data-rcat="desserts">Десерты</button>
+            <button class="tab-btn" data-rcat="bakery">Выпечка</button>
+            <button class="tab-btn" data-rcat="drinks">Напитки</button>
+            <button class="tab-btn" data-rcat="tvorog">Блюда с творогом</button>
+            <button class="tab-btn" data-rcat="yogurt">С йогуртом</button>
+            <button class="tab-btn" data-rcat="smetana">Со сметаной</button>
+          </div>
+          <div class="search-box">
+            <input type="search" id="recipeSearchInput" placeholder="Найти рецепт..." aria-label="Поиск рецептов" />
+          </div>
+        </div>
+
+        <div class="recipes-grid" id="recipesGrid"></div>
+      </div>
+    </section>
+
+    <section class="section news-section" id="news">
+      <div class="container">
+        <div class="section-header">
+          <span class="eyebrow">Медиацентр</span>
+          <h2 class="section-title">Новости компании</h2>
+        </div>
+
+        <div class="category-tabs center-tabs" id="newsTabs">
+          <button class="tab-btn active" data-ncat="all">Все новости</button>
+          <button class="tab-btn" data-ncat="company">Новости компании</button>
+          <button class="tab-btn" data-ncat="new_products">Новые продукты</button>
+          <button class="tab-btn" data-ncat="production">Производство</button>
+          <button class="tab-btn" data-ncat="events">Мероприятия</button>
+          <button class="tab-btn" data-ncat="promo">Акции</button>
+        </div>
+
+        <div class="news-grid" id="newsGrid"></div>
+
+        <div class="newsletter-box glass-panel">
+          <div>
+            <h3>Подпишитесь на новости «Белой Реки»</h3>
+            <p>Узнавайте первыми о новинках, акциях и событиях бренда. (Требуется интеграция с почтовым сервисом).</p>
+          </div>
+          <form id="newsletterForm" class="newsletter-form">
+            <input type="email" required placeholder="Ваш e-mail..." aria-label="Email для подписки" />
+            <button type="submit" class="btn btn-primary">Подписаться</button>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <section class="section extras-section" id="faq">
+      <div class="container extras-grid">
+        <div class="downloads-card glass-panel">
+          <h3>Центр загрузок и карьера</h3>
+          <ul class="doc-list">
+            <li>
+              <span>📄 Каталог продукции «Белая Река»</span>
+              <button class="btn-link" id="dlCatalogDoc">Скачать</button>
+            </li>
+            <li>
+              <span>📊 Презентация для партнёров</span>
+              <button class="btn-link" id="dlPresDoc">Скачать презентацию</button>
+            </li>
+            <li>
+              <span>🛡️ Сертификаты соответствия</span>
+              <button class="btn-link" data-modal="certsModal">Открыть список</button>
+            </li>
+            <li>
+              <span>💼 Вакансии в компании</span>
+              <button class="btn-link" data-modal="careerModal">Посмотреть вакансии / Отправить резюме</button>
+            </li>
+          </ul>
+        </div>
+
+        <div class="faq-card glass-panel">
+          <h3>Часто задаваемые вопросы (FAQ)</h3>
+          <div class="accordion" id="faqAccordion">
+            <div class="acc-item">
+              <button class="acc-header">Где можно приобрести продукцию «Белая Река»?</button>
+              <div class="acc-body">Продукция представлена в розничных магазинах и торговых сетях Кыргызстана. Актуальный список точек продаж уточняйте через форму регионального запроса.</div>
+            </div>
+            <div class="acc-item">
+              <button class="acc-header">Как стать дистрибьютором или оптовым клиентом?</button>
+              <div class="acc-body">Заполните заявку в разделе «Сотрудничество», указав регион и контактные данные. Менеджер свяжется с вами для согласования условий.</div>
+            </div>
+            <div class="acc-item">
+              <button class="acc-header">Как хранится молочная продукция при доставке?</button>
+              <div class="acc-body">Соблюдается непрерывная холодовая цепь от цеха охлаждения завода до прилавка магазина.</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section contacts-section" id="contacts">
+      <div class="container">
+        <div class="final-brand-banner">
+          <div class="river-converge-line"></div>
+          <div class="final-logo-lockup">
+            <svg viewBox="0 0 64 64" width="56" height="56">
+              <path fill="#0056D2" d="M32 4C32 4 12 28 12 42a20 20 0 0 0 40 0C52 28 32 4 32 4z"/>
+              <path fill="#ffffff" opacity="0.5" d="M24 38a8 8 0 0 1 8-8c-2 4-2 10 2 14a8 8 0 0 1-10-6z"/>
+            </svg>
+            <h2>БЕЛАЯ РЕКА</h2>
+            <p>Свежесть, которую чувствуешь</p>
+          </div>
+        </div>
+
+        <div class="contacts-grid glass-panel">
+          <div class="contact-details">
+            <span class="eyebrow">Связь с нами</span>
+            <h3>Контактная информация</h3>
+
+            <div class="contact-item">
+              <strong>Адрес компании:</strong>
+              <p>[Добавить адрес компании и производства]</p>
+            </div>
+            <div class="contact-item">
+              <strong>Телефон горячей линии / офиса:</strong>
+              <p>[Указать телефон компании]</p>
+            </div>
+            <div class="contact-item">
+              <strong>Электронная почта:</strong>
+              <p>[Указать официальный e-mail]</p>
+            </div>
+
+            <div class="messenger-buttons">
+              <a href="#contacts" class="btn btn-sm btn-green" data-placeholder-action="Указать номер WhatsApp компании">Написать в WhatsApp</a>
+              <a href="#contacts" class="btn btn-sm btn-sky" data-placeholder-action="Указать ссылку на Telegram компании">Перейти в Telegram</a>
+              <button class="btn btn-sm btn-outline" data-modal="callbackModal">Заказать обратный звонок</button>
+            </div>
+
+            <div class="location-map-placeholder">
+              <span>🗺️ [Здесь подключается интерактивная карта расположения офиса / завода (2GIS / Google Maps)]</span>
+            </div>
+          </div>
+
+          <div class="contact-form-wrapper">
+            <h3>Связаться с нами / Оставить отзыв</h3>
+            <p class="form-notice">⚠️ Форма подготовлена для интеграции с сервером (отправка данных в реальную БД не активна).</p>
+            <form id="contactForm" class="styled-form">
+              <div class="form-group">
+                <label for="cName">Имя *</label>
+                <input type="text" id="cName" required placeholder="Ваше имя" />
+              </div>
+              <div class="form-group">
+                <label for="cPhone">Телефон или E-mail *</label>
+                <input type="text" id="cPhone" required placeholder="+996 (...) или email" />
+              </div>
+              <div class="form-group">
+                <label for="cTopic">Тема обращения</label>
+                <select id="cTopic">
+                  <option>Задать вопрос</option>
+                  <option>Оставить отзыв о продукции</option>
+                  <option>Сотрудничество</option>
+                </select>
+              </div>
+              <div class="form-group">
+                <label for="cMsg">Сообщение *</label>
+                <textarea id="cMsg" rows="4" required placeholder="Напишите ваш вопрос или отзыв..."></textarea>
+              </div>
+              <button type="submit" class="btn btn-primary btn-block">Отправить сообщение</button>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <div>
+        <strong>© <span id="currentYear">2026</span> Молочная компания «Белая Река»</strong>
+        <p class="footer-note">Все права защищены. Информация на сайте носит ознакомительный характер.</p>
+      </div>
+      <div class="footer-links">
+        <a href="#products">Продукция</a>
+        <a href="#quality">Качество</a>
+        <a href="#partnership">Партнёрам</a>
+        <button class="btn-top" id="scrollTopBtn" aria-label="Вернуться наверх">↑ Наверх</button>
+      </div>
+    </div>
+  </footer>
+
+  <div class="mascot-widget" id="mascotWidget">
+    <div class="mascot-bubble" id="mascotBubble">
+      Привет! Я маскот «Белой Реки». Помочь подобрать свежий продукт?
+      <button class="mascot-close" id="closeMascotBubble" aria-label="Закрыть подсказку">×</button>
+    </div>
+    <button class="mascot-avatar" id="mascotBtn" title="Интерактивный маскот Белой Реки" aria-label="Открыть помощник маскота">🐮</button>
+  </div>
+
+  <div class="modal-backdrop" id="universalModal" role="dialog" aria-modal="true" hidden>
+    <div class="modal-window glass-panel">
+      <button class="modal-close" id="modalCloseBtn" aria-label="Закрыть окно">✕</button>
+      <div id="modalBody"></div>
+    </div>
+  </div>
+
+  <div class="toast-container" id="toastContainer" aria-live="polite"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
